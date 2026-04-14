@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Yuvraj Singh - Portfolio</title>
+  
+  <!-- Font Awesome & Google Fonts (Poppins) -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Navbar -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <div class="logo"><a href="#hero">Yuvraj</a></div>
+      <ul class="nav-links">
+        <li><a href="#hero" class="active">Home</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <div class="hamburger">
+        <i class="fa-solid fa-bars"></i>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section id="hero" class="hero">
+    <div class="hero-content">
+      <h1 class="hero-name fade-up">Yuvraj Singh</h1>
+      <h2 class="hero-subtitle fade-up delay-1">AI/ML Student | Web Developer</h2>
+      <p class="hero-intro fade-up delay-2">
+        I create elegant, high-performance web applications and intelligent data solutions. Dedicated to clean code and corporate-grade design.
+      </p>
+      <div class="hero-buttons fade-up delay-3">
+        <a href="#projects" class="btn btn-primary">View Projects</a>
+        <a href="#contact" class="btn btn-secondary">Contact Me</a>
+      </div>
+      
+      <a href="#skills" class="scroll-down fade-up delay-4">
+        <i class="fa-solid fa-chevron-down"></i>
+      </a>
+    </div>
+  </section>
+
+  <!-- Skills Section -->
+  <section id="skills" class="skills-section bg-gray">
+    <div class="container section-header reveal">
+      <h2 class="section-title">My Skills</h2>
+      <div class="line"></div>
+    </div>
+    
+    <div class="container skills-grid">
+      <!-- C -->
+      <div class="skill-card reveal">
+        <i class="fa-solid fa-c skill-icon"></i>
+        <h3>C</h3>
+        <p>Low-level systems programming and algorithms.</p>
+      </div>
+      <!-- Java -->
+      <div class="skill-card reveal delay-1">
+        <i class="fa-brands fa-java skill-icon"></i>
+        <h3>Java</h3>
+        <p>Enterprise architecture and OOP patterns.</p>
+      </div>
+      <!-- React -->
+      <div class="skill-card reveal delay-2">
+        <i class="fa-brands fa-react skill-icon"></i>
+        <h3>React</h3>
+        <p>Dynamic, component-driven UI development.</p>
+      </div>
+      <!-- HTML -->
+      <div class="skill-card reveal">
+        <i class="fa-brands fa-html5 skill-icon"></i>
+        <h3>HTML</h3>
+        <p>Semantic markup and web accessibility.</p>
+      </div>
+      <!-- CSS -->
+      <div class="skill-card reveal delay-1">
+        <i class="fa-brands fa-css3-alt skill-icon"></i>
+        <h3>CSS</h3>
+        <p>Responsive layouts and smooth animations.</p>
+      </div>
+      <!-- JavaScript -->
+      <div class="skill-card reveal delay-2">
+        <i class="fa-brands fa-js skill-icon"></i>
+        <h3>JavaScript</h3>
+        <p>Client-side logic and DOM manipulation.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects Section -->
+  <section id="projects" class="projects-section">
+    <div class="container section-header reveal">
+      <h2 class="section-title">My Projects</h2>
+      <div class="line"></div>
+    </div>
+    
+    <div class="container projects-grid">
+      
+      <!-- Project 1 -->
+      <div class="project-card reveal">
+        <div class="project-info">
+          <h3>ML Analytics Dashboard</h3>
+          <p>A comprehensive dashboard plotting AI/ML datasets natively in the browser with extreme performance.</p>
+          <div class="tags">
+            <span>React</span><span>Python</span><span>Chart.js</span>
+          </div>
+          <div class="project-buttons">
+            <a href="#" class="btn-sm"><i class="fa-solid fa-globe"></i> Live Demo</a>
+            <a href="#" class="btn-sm btn-outline"><i class="fa-brands fa-github"></i> GitHub</a>
+          </div>
+        </div>
+      </div>
+      
+      <!-- Project 2 -->
+      <div class="project-card reveal delay-1">
+        <div class="project-info">
+          <h3>E-Commerce Backend</h3>
+          <p>A secure Java-based backend supporting high-transaction e-commerce shopping carts and user auth.</p>
+          <div class="tags">
+            <span>Java</span><span>Spring</span><span>MySQL</span>
+          </div>
+          <div class="project-buttons">
+            <a href="#" class="btn-sm"><i class="fa-solid fa-globe"></i> Live Demo</a>
+            <a href="#" class="btn-sm btn-outline"><i class="fa-brands fa-github"></i> GitHub</a>
+          </div>
+        </div>
+      </div>
+      
+      <!-- Project 3 -->
+      <div class="project-card reveal delay-2">
+        <div class="project-info">
+          <h3>Real-time Chat App</h3>
+          <p>A fast messaging platform with custom WebSockets allowing seamless instant communication.</p>
+          <div class="tags">
+            <span>JavaScript</span><span>Node.js</span><span>Socket.io</span>
+          </div>
+          <div class="project-buttons">
+            <a href="#" class="btn-sm"><i class="fa-solid fa-globe"></i> Live Demo</a>
+            <a href="#" class="btn-sm btn-outline"><i class="fa-brands fa-github"></i> GitHub</a>
+          </div>
+        </div>
+      </div>
+      
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact" class="contact-section bg-gray">
+    <div class="container section-header reveal">
+      <h2 class="section-title">Contact Me</h2>
+      <div class="line"></div>
+    </div>
+    
+    <div class="container contact-container">
+      <div class="contact-card reveal">
+        <div class="contact-links">
+          <a href="mailto:yuvraj@example.com" class="contact-item">
+            <i class="fa-solid fa-envelope"></i>
+            <span>yuvraj@example.com</span>
+          </a>
+          <a href="#" class="contact-item">
+            <i class="fa-brands fa-linkedin"></i>
+            <span>LinkedIn Profile</span>
+          </a>
+          <a href="#" class="contact-item">
+            <i class="fa-brands fa-github"></i>
+            <span>GitHub Profile</span>
+          </a>
+        </div>
+        
+        <form class="contact-form">
+          <input type="text" placeholder="Your Name" required />
+          <input type="email" placeholder="Your Email" required />
+          <textarea rows="4" placeholder="Your Message" required></textarea>
+          <button type="submit" class="btn btn-primary">Send Message</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <p>&copy; 2026 Yuvraj Singh. Built with modern web technologies.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

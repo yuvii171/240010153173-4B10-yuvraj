@@ -1,0 +1,435 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Karthik S — Senior Full-Stack Software Engineer & Solutions Architect. Specializing in AI/ML, cloud infrastructure, and scalable system design.">
+  <title>Karthik S | Full-Stack Engineer & Solutions Architect</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ===== FLOATING NAVBAR ===== -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-inner">
+      <div class="nav-logo">
+        <span>KS</span>
+      </div>
+      <ul class="nav-links">
+        <li><a href="#hero" class="nav-link active" id="nav-home">Home</a></li>
+        <li><a href="#specializations" class="nav-link" id="nav-spec">Specializations</a></li>
+        <li><a href="#about" class="nav-link" id="nav-about">About</a></li>
+        <li><a href="#skills" class="nav-link" id="nav-skills">Skills</a></li>
+        <li><a href="#projects" class="nav-link" id="nav-projects">Projects</a></li>
+      </ul>
+      <a href="mailto:karthik@example.com" class="btn-talk" id="btn-talk">Let's Talk</a>
+      <div class="hamburger" id="hamburger"><span></span><span></span><span></span></div>
+    </div>
+  </nav>
+
+  <!-- Mobile menu -->
+  <div class="mobile-menu" id="mobile-menu">
+    <ul>
+      <li><a href="#hero" class="mob-link">Home</a></li>
+      <li><a href="#specializations" class="mob-link">Specializations</a></li>
+      <li><a href="#about" class="mob-link">About</a></li>
+      <li><a href="#skills" class="mob-link">Skills</a></li>
+      <li><a href="#projects" class="mob-link">Projects</a></li>
+      <li><a href="mailto:karthik@example.com" class="mob-link highlight">Let's Talk</a></li>
+    </ul>
+  </div>
+
+  <!-- ===== HERO SECTION ===== -->
+  <section id="hero" class="hero">
+    <div class="hero-container">
+      <div class="hero-text fade-up">
+        <p class="hero-greeting">I am Karthik,</p>
+        <h1 class="hero-headline">Full-Stack Software<br>Engineer &amp; Solutions<br>Architect.</h1>
+        <p class="hero-sub">Synthesizing deep-learning algorithms with robust architecture to create intelligent, secure, and scalable solutions.</p>
+        <div class="hero-actions">
+          <a href="#" class="btn-download" id="btn-cv">
+            <i class="fa-solid fa-download"></i> Download CV
+          </a>
+          <div class="social-icons">
+            <a href="https://linkedin.com" target="_blank" class="social-icon" id="hero-linkedin" aria-label="LinkedIn">
+              <i class="fa-brands fa-linkedin-in"></i>
+            </a>
+            <a href="https://github.com" target="_blank" class="social-icon" id="hero-github" aria-label="GitHub">
+              <i class="fa-brands fa-github"></i>
+            </a>
+          </div>
+        </div>
+      </div>
+      <div class="hero-image fade-up delay-2">
+        <div class="img-wrapper">
+          <img src="portrait.png" alt="Karthik — Full-Stack Engineer & Solutions Architect" id="hero-portrait">
+        </div>
+        <div class="hero-badge">
+          <span class="badge-dot"></span>
+          <span>Available for work</span>
+        </div>
+      </div>
+    </div>
+    <!-- scroll indicator -->
+    <div class="scroll-hint">
+      <span>Scroll</span>
+      <div class="scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- ===== SPECIALIZATIONS ===== -->
+  <section id="specializations" class="section specializations">
+    <div class="container">
+      <div class="section-header reveal">
+        <h2 class="section-title">Specializations</h2>
+        <p class="section-sub">What I architect, build, and deliver.</p>
+      </div>
+      <div class="spec-grid">
+
+        <div class="spec-card reveal" id="spec-1">
+          <div class="spec-icon"><i class="fa-solid fa-brain"></i></div>
+          <h3>AI &amp; ML Solutions</h3>
+          <p>Designing and deploying production-grade machine learning pipelines, LLM integrations, and neural network architectures for real-world business problems.</p>
+          <div class="tag-row">
+            <span class="pill-tag">Deep Learning</span>
+            <span class="pill-tag">Custom Models</span>
+          </div>
+        </div>
+
+        <div class="spec-card reveal delay-1" id="spec-2">
+          <div class="spec-icon"><i class="fa-solid fa-server"></i></div>
+          <h3>Backend Engineering</h3>
+          <p>Building high-throughput, fault-tolerant microservices with clean API contracts, event-driven design, and distributed data management.</p>
+          <div class="tag-row">
+            <span class="pill-tag">Microservices</span>
+            <span class="pill-tag">REST / gRPC</span>
+          </div>
+        </div>
+
+        <div class="spec-card reveal delay-2" id="spec-3">
+          <div class="spec-icon"><i class="fa-brands fa-aws"></i></div>
+          <h3>Cloud &amp; DevOps</h3>
+          <p>Architecting secure, auto-scaling cloud infrastructure on AWS &amp; GCP with full CI/CD pipelines, containerisation, and infra-as-code workflows.</p>
+          <div class="tag-row">
+            <span class="pill-tag">AWS / GCP</span>
+            <span class="pill-tag">Kubernetes</span>
+          </div>
+        </div>
+
+        <div class="spec-card reveal delay-3" id="spec-4">
+          <div class="spec-icon"><i class="fa-solid fa-shield-halved"></i></div>
+          <h3>Security &amp; Compliance</h3>
+          <p>Implementing zero-trust security models, cryptographic protocols, penetration testing pipelines, and regulatory compliance frameworks (SOC 2, ISO 27001).</p>
+          <div class="tag-row">
+            <span class="pill-tag">Zero-Trust</span>
+            <span class="pill-tag">SOC 2</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== ABOUT ME ===== -->
+  <section id="about" class="section about">
+    <div class="container">
+      <div class="section-header reveal">
+        <h2 class="section-title">About Me</h2>
+      </div>
+      <p class="about-desc reveal">
+        With over five years of engineering experience spanning startups and enterprise environments, I bridge the gap between cutting-edge AI research and production-ready systems. I've architected platforms handling millions of daily requests, led cross-functional teams across three continents, and hold eight active certifications across AWS, GCP, and security frameworks. My philosophy is simple: thoughtful design, bulletproof code, and relentless optimisation.
+      </p>
+
+      <div class="approach-row reveal delay-1">
+        <div class="approach-card" id="approach-1">
+          <span class="approach-num">01</span>
+          <span class="approach-title">Design Systems</span>
+          <span class="approach-desc">Component-driven, accessible, and pixel-perfect from day one.</span>
+        </div>
+        <div class="approach-card" id="approach-2">
+          <span class="approach-num">02</span>
+          <span class="approach-title">Build for Scale</span>
+          <span class="approach-desc">Architecture that handles 10× growth without panic refactors.</span>
+        </div>
+        <div class="approach-card" id="approach-3">
+          <span class="approach-num">03</span>
+          <span class="approach-title">Security &amp; Compliance</span>
+          <span class="approach-desc">Security-first mindset baked into every layer of the stack.</span>
+        </div>
+      </div>
+
+      <div class="stats-row reveal delay-2">
+        <div class="stat-item">
+          <span class="stat-num">05<span class="stat-plus">+</span></span>
+          <span class="stat-label">Years of Experience</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat-item">
+          <span class="stat-num">10<span class="stat-plus">+</span></span>
+          <span class="stat-label">Projects Completed</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat-item">
+          <span class="stat-num">08<span class="stat-plus">+</span></span>
+          <span class="stat-label">Core Certifications<br><span class="stat-note">AWS, GCP, CISSP…</span></span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== SKILLS ===== -->
+  <section id="skills" class="section skills">
+    <div class="container">
+      <div class="section-header reveal">
+        <h2 class="section-title">Skills</h2>
+        <p class="section-sub">Technologies I wield every day.</p>
+      </div>
+      <div class="skills-grid">
+
+        <div class="skill-category reveal" id="skill-backend">
+          <h4><i class="fa-solid fa-database"></i> Backend Tech</h4>
+          <div class="tag-row">
+            <span class="pill-tag">Python</span>
+            <span class="pill-tag">Node.js</span>
+            <span class="pill-tag">Go</span>
+            <span class="pill-tag">Java</span>
+            <span class="pill-tag">FastAPI</span>
+            <span class="pill-tag">PostgreSQL</span>
+            <span class="pill-tag">Redis</span>
+          </div>
+        </div>
+
+        <div class="skill-category reveal delay-1" id="skill-frontend">
+          <h4><i class="fa-solid fa-palette"></i> Frontend Tech</h4>
+          <div class="tag-row">
+            <span class="pill-tag">React</span>
+            <span class="pill-tag">Next.js</span>
+            <span class="pill-tag">TypeScript</span>
+            <span class="pill-tag">Vue.js</span>
+            <span class="pill-tag">Tailwind CSS</span>
+            <span class="pill-tag">GraphQL</span>
+          </div>
+        </div>
+
+        <div class="skill-category reveal delay-2" id="skill-cloud">
+          <h4><i class="fa-brands fa-aws"></i> Cloud &amp; DevOps</h4>
+          <div class="tag-row">
+            <span class="pill-tag">AWS</span>
+            <span class="pill-tag">GCP</span>
+            <span class="pill-tag">Docker</span>
+            <span class="pill-tag">Kubernetes</span>
+            <span class="pill-tag">Terraform</span>
+            <span class="pill-tag">GitHub Actions</span>
+          </div>
+        </div>
+
+        <div class="skill-category reveal delay-3" id="skill-ai">
+          <h4><i class="fa-solid fa-robot"></i> AI / ML Tools</h4>
+          <div class="tag-row">
+            <span class="pill-tag">TensorFlow</span>
+            <span class="pill-tag">PyTorch</span>
+            <span class="pill-tag">LangChain</span>
+            <span class="pill-tag">Scikit-learn</span>
+            <span class="pill-tag">HuggingFace</span>
+            <span class="pill-tag">OpenCV</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FEATURED PROJECTS ===== -->
+  <section id="projects" class="section projects">
+    <div class="container">
+      <div class="section-header reveal">
+        <h2 class="section-title">Featured Projects</h2>
+        <p class="section-sub">Ten production-grade systems — built with intent.</p>
+      </div>
+
+      <div class="projects-grid">
+
+        <!-- Project 1 -->
+        <div class="proj-card reveal" id="proj-1">
+          <div class="proj-thumb">
+            <i class="fa-solid fa-link"></i>
+          </div>
+          <div class="proj-body">
+            <h3 class="proj-title">Digital Evidence Tracker</h3>
+            <p class="proj-desc">Immutable chain-of-custody system for law enforcement using blockchain to guarantee evidence integrity.</p>
+            <div class="tag-row">
+              <span class="pill-tag sm">Blockchain</span>
+              <span class="pill-tag sm">Security</span>
+            </div>
+            <a href="#" class="view-link">View Project <i class="fa-solid fa-arrow-right"></i></a>
+          </div>
+        </div>
+
+        <!-- Project 2 -->
+        <div class="proj-card reveal delay-1" id="proj-2">
+          <div class="proj-thumb">
+            <i class="fa-solid fa-brain"></i>
+          </div>
+          <div class="proj-body">
+            <h3 class="proj-title">Neural Threat Detector</h3>
+            <p class="proj-desc">Real-time network intrusion detection powered by LSTM networks trained on labelled PCAP traffic data.</p>
+            <div class="tag-row">
+              <span class="pill-tag sm">Deep Learning</span>
+              <span class="pill-tag sm">Cybersecurity</span>
+            </div>
+            <a href="#" class="view-link">View Project <i class="fa-solid fa-arrow-right"></i></a>
+          </div>
+        </div>
+
+        <!-- Project 3 -->
+        <div class="proj-card reveal delay-2" id="proj-3">
+          <div class="proj-thumb">
+            <i class="fa-solid fa-cloud"></i>
+          </div>
+          <div class="proj-body">
+            <h3 class="proj-title">CloudOps Commander</h3>
+            <p class="proj-desc">A unified SaaS dashboard for managing multi-cloud resources, cost analytics, and automated auto-scaling policies.</p>
+            <div class="tag-row">
+              <span class="pill-tag sm">AWS / GCP</span>
+              <span class="pill-tag sm">Terraform</span>
+            </div>
+            <a href="#" class="view-link">View Project <i class="fa-solid fa-arrow-right"></i></a>
+          </div>
+        </div>
+
+        <!-- Project 4 -->
+        <div class="proj-card reveal delay-3" id="proj-4">
+          <div class="proj-thumb">
+            <i class="fa-solid fa-chart-line"></i>
+          </div>
+          <div class="proj-body">
+            <h3 class="proj-title">QuantEdge Analytics</h3>
+            <p class="proj-desc">Algorithmic trading platform with ML signal generation, back-testing engine, and live order routing.</p>
+            <div class="tag-row">
+              <span class="pill-tag sm">Python</span>
+              <span class="pill-tag sm">FinTech</span>
+            </div>
+            <a href="#" class="view-link">View Project <i class="fa-solid fa-arrow-right"></i></a>
+          </div>
+        </div>
+
+        <!-- Project 5 -->
+        <div class="proj-card reveal delay-4" id="proj-5">
+          <div class="proj-thumb">
+            <i class="fa-solid fa-comments"></i>
+          </div>
+          <div class="proj-body">
+            <h3 class="proj-title">LinguaBot Enterprise</h3>
+            <p class="proj-desc">Fine-tuned LLM customer support system with RAG pipeline, multi-lingual support, and CRM integration.</p>
+            <div class="tag-row">
+              <span class="pill-tag sm">LangChain</span>
+              <span class="pill-tag sm">RAG</span>
+            </div>
+            <a href="#" class="view-link">View Project <i class="fa-solid fa-arrow-right"></i></a>
+          </div>
+        </div>
+
+        <!-- Project 6 -->
+        <div class="proj-card reveal" id="proj-6">
+          <div class="proj-thumb">
+            <i class="fa-solid fa-shield-halved"></i>
+          </div>
+          <div class="proj-body">
+            <h3 class="proj-title">SecureVault API</h3>
+            <p class="proj-desc">Zero-knowledge encrypted secrets management service with RBAC, audit logs, and SOC 2 compliance.</p>
+            <div class="tag-row">
+              <span class="pill-tag sm">Zero-Trust</span>
+              <span class="pill-tag sm">Go</span>
+            </div>
+            <a href="#" class="view-link">View Project <i class="fa-solid fa-arrow-right"></i></a>
+          </div>
+        </div>
+
+        <!-- Project 7 -->
+        <div class="proj-card reveal delay-1" id="proj-7">
+          <div class="proj-thumb">
+            <i class="fa-solid fa-hospital"></i>
+          </div>
+          <div class="proj-body">
+            <h3 class="proj-title">MedScan AI</h3>
+            <p class="proj-desc">Medical imaging analysis platform using convolutional networks to detect anomalies in X-ray and MRI scans.</p>
+            <div class="tag-row">
+              <span class="pill-tag sm">PyTorch</span>
+              <span class="pill-tag sm">Healthcare</span>
+            </div>
+            <a href="#" class="view-link">View Project <i class="fa-solid fa-arrow-right"></i></a>
+          </div>
+        </div>
+
+        <!-- Project 8 -->
+        <div class="proj-card reveal delay-2" id="proj-8">
+          <div class="proj-thumb">
+            <i class="fa-solid fa-shop"></i>
+          </div>
+          <div class="proj-body">
+            <h3 class="proj-title">HyperCommerce Platform</h3>
+            <p class="proj-desc">Headless e-commerce backend with real-time inventory, personalisation engine, and sub-100ms checkout APIs.</p>
+            <div class="tag-row">
+              <span class="pill-tag sm">Node.js</span>
+              <span class="pill-tag sm">Microservices</span>
+            </div>
+            <a href="#" class="view-link">View Project <i class="fa-solid fa-arrow-right"></i></a>
+          </div>
+        </div>
+
+        <!-- Project 9 -->
+        <div class="proj-card reveal delay-3" id="proj-9">
+          <div class="proj-thumb">
+            <i class="fa-solid fa-earth-americas"></i>
+          </div>
+          <div class="proj-body">
+            <h3 class="proj-title">GeoFlux Monitor</h3>
+            <p class="proj-desc">Geospatial IoT data aggregation platform processing satellite telemetry for climate analytics dashboards.</p>
+            <div class="tag-row">
+              <span class="pill-tag sm">IoT</span>
+              <span class="pill-tag sm">GCP BigQuery</span>
+            </div>
+            <a href="#" class="view-link">View Project <i class="fa-solid fa-arrow-right"></i></a>
+          </div>
+        </div>
+
+        <!-- Project 10 -->
+        <div class="proj-card reveal delay-4" id="proj-10">
+          <div class="proj-thumb">
+            <i class="fa-solid fa-graduation-cap"></i>
+          </div>
+          <div class="proj-body">
+            <h3 class="proj-title">EduPath Adaptive LMS</h3>
+            <p class="proj-desc">AI-driven learning management system that generates personalised study paths and predicts learner performance.</p>
+            <div class="tag-row">
+              <span class="pill-tag sm">Scikit-learn</span>
+              <span class="pill-tag sm">EdTech</span>
+            </div>
+            <a href="#" class="view-link">View Project <i class="fa-solid fa-arrow-right"></i></a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="footer-logo"><span>KS</span></div>
+      <p class="footer-copy">&copy; 2026 Karthik S. Crafted with precision.</p>
+      <div class="footer-socials">
+        <a href="https://linkedin.com" target="_blank" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+        <a href="https://github.com" target="_blank" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+        <a href="mailto:karthik@example.com" aria-label="Email"><i class="fa-solid fa-envelope"></i></a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

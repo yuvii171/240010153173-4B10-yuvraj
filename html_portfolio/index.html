@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Yuvraj Singh | Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+  <!-- Glowing Cursor -->
+  <div class="cursor-glow"></div>
+
+  <!-- Sticky Navbar -->
+  <nav class="navbar">
+    <div class="nav-logo">YS</div>
+    <ul class="nav-links">
+      <li><a href="#hero">Home</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+
+  <!-- Hero Section -->
+  <section id="hero" class="hero section">
+    <div class="particle-flow"></div>
+    <div class="hero-content hidden">
+      <h1 class="hero-title">Yuvraj Singh</h1>
+      <h2 class="hero-subtitle"><span id="typewriter"></span><span class="cursor"></span></h2>
+      <a href="#skills" class="scroll-indicator">
+        <span>Scroll Down</span>
+        <i class="fa-solid fa-chevron-down blink"></i>
+      </a>
+    </div>
+  </section>
+
+  <!-- Skills Section -->
+  <section id="skills" class="skills section">
+    <div class="container">
+      <h2 class="section-title hidden">My Skills</h2>
+      <div class="skills-grid">
+        <!-- Skill Item -->
+        <div class="skill-card hidden">
+          <i class="fa-solid fa-code skill-icon"></i>
+          <h3>C</h3>
+          <div class="progress-bg"><div class="progress-bar" data-width="85%"></div></div>
+        </div>
+        <!-- Skill Item -->
+        <div class="skill-card hidden">
+          <i class="fa-brands fa-java skill-icon"></i>
+          <h3>Java</h3>
+          <div class="progress-bg"><div class="progress-bar" data-width="80%"></div></div>
+        </div>
+        <!-- Skill Item -->
+        <div class="skill-card hidden">
+          <i class="fa-brands fa-react skill-icon"></i>
+          <h3>React</h3>
+          <div class="progress-bg"><div class="progress-bar" data-width="90%"></div></div>
+        </div>
+        <!-- Skill Item -->
+        <div class="skill-card hidden">
+          <i class="fa-brands fa-html5 skill-icon"></i>
+          <h3>HTML & CSS</h3>
+          <div class="progress-bg"><div class="progress-bar" data-width="95%"></div></div>
+        </div>
+        <!-- Skill Item -->
+        <div class="skill-card hidden">
+          <i class="fa-brands fa-js skill-icon"></i>
+          <h3>JavaScript</h3>
+          <div class="progress-bg"><div class="progress-bar" data-width="88%"></div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects Section -->
+  <section id="projects" class="projects section">
+    <div class="container">
+      <h2 class="section-title hidden">Projects</h2>
+      
+      <div class="projects-grid">
+        <!-- Project Card -->
+        <div class="project-card hidden">
+          <div class="project-content">
+            <h3>AI Image Generator</h3>
+            <p>A machine learning tool that creates stunning imagery based on text prompts.</p>
+            <div class="tech-stack">
+              <span>Python</span><span>React</span><span>TensorFlow</span>
+            </div>
+            <a href="#" class="btn">View Project</a>
+          </div>
+        </div>
+        
+        <!-- Project Card -->
+        <div class="project-card hidden">
+          <div class="project-content">
+            <h3>Interactive Dashboard</h3>
+            <p>A full-stack analytics platform with real-time data flow and reactive components.</p>
+            <div class="tech-stack">
+              <span>React</span><span>Node.js</span><span>Chart.js</span>
+            </div>
+            <a href="#" class="btn">View Project</a>
+          </div>
+        </div>
+
+        <!-- Project Card -->
+        <div class="project-card hidden">
+          <div class="project-content">
+            <h3>E-Commerce Core</h3>
+            <p>A robust backend architecture built in Java with secure payment gateways integration.</p>
+            <div class="tech-stack">
+              <span>Java</span><span>Spring</span><span>MySQL</span>
+            </div>
+            <a href="#" class="btn">View Project</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact" class="contact section">
+    <div class="container hidden">
+      <h2 class="section-title">Get In Touch</h2>
+      <p class="contact-desc">Currently open for new opportunities. Whether you have a question or just want to say hi, I'll try my best to get back to you!</p>
+      <a href="mailto:yuvraj@example.com" class="btn contact-btn">Say Hello</a>
+      
+      <div class="social-links">
+        <a href="#"><i class="fa-brands fa-github"></i></a>
+        <a href="#"><i class="fa-brands fa-linkedin-in"></i></a>
+        <a href="#"><i class="fa-brands fa-twitter"></i></a>
+      </div>
+    </div>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>
