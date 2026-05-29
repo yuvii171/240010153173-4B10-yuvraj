@@ -1,4 +1,4 @@
-🚀 OmniKit — Your All-in-One Smart Toolkit Hub
+🚀 — Your All-in-One Smart Toolkit Hub
 
 Welcome to OmniKit, a modern, high-performance multipurpose toolkit designed to bring together essential utilities into one seamless and visually stunning experience.
 
